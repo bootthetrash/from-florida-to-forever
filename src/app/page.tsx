@@ -776,6 +776,119 @@ export default function Home() {
           </div>
 
         </article>
+
+        <article id="our-forever" className="mt-24 w-full min-w-0 overflow-hidden bg-[#263e39] px-6 py-24 text-[#f6f3ea] md:px-12">
+
+          <div className="mx-auto max-w-5xl">
+
+            <div className="mb-12 text-center">
+              <p className="text-xs uppercase tracking-[0.3em] text-[#c4b79f]">
+                Chapter Seven
+              </p>
+
+              <h2 className="mt-6 font-serif text-5xl md:text-7xl">
+                Our Forever Begins.
+              </h2>
+
+              <p className="mt-6 text-xs uppercase tracking-[0.25em] text-[#c4b79f]">
+                Honolulu · Hawaii · Our Home
+              </p>
+            </div>
+
+            <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <img
+                src="/adventures/our-forever/IMG_2055.jpeg"
+                alt="Our new life together in Hawaii"
+                className="h-full w-full object-cover"
+              />
+              <span className="absolute bottom-6 left-8 font-serif text-7xl text-white">
+                07
+              </span>
+            </div>
+
+            <div className="mx-auto max-w-3xl py-16 text-center">
+
+              <p className="font-serif text-3xl italic leading-relaxed md:text-4xl">
+                We didn&apos;t just find paradise.
+                We made it home.
+              </p>
+
+              <div className="mx-auto my-10 h-px w-20 bg-[#c4b79f]/50" />
+
+              <p className="text-lg leading-loose text-[#f6f3ea]/80">
+                After everything we had experienced, every place we had visited,
+                and every version of ourselves we had outgrown, we finally
+                decided to choose a different life.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose text-[#f6f3ea]/80">
+                We left behind the familiar, packed our belongings, and
+                traveled thousands of miles to a little island in the
+                middle of the Pacific. Not because we had everything
+                figured out, but because we knew we wanted to figure
+                it out together.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose text-[#f6f3ea]/80">
+                Today, we are husbands. Hawaii is our home.
+                We are building new friendships, creating new traditions,
+                and discovering what life can be when we give ourselves
+                the freedom to start again.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose text-[#f6f3ea]/80">
+                We will always carry the memories of the people,
+                places, and adventures that brought us here.
+                They are part of our story, even as we begin
+                writing something entirely new.
+              </p>
+
+            </div>
+
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
+              {["C3C17590-BAAC-4F7C-ABD5-E02C947DF1CB.png", "IMG_1995.jpeg", "IMG_2002.jpeg", "IMG_2003.jpeg", "IMG_2053.jpeg", "IMG_2056.jpeg"].map((photo) => (
+                <div key={photo} className="aspect-[4/5] min-w-0 overflow-hidden">
+                  <img
+                    src={`/adventures/our-forever/${photo}`}
+                    alt="Making memories in our new home"
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mx-auto max-w-3xl pb-6 pt-20 text-center">
+
+              <p className="text-xs uppercase tracking-[0.3em] text-[#c4b79f]">
+                To be continued
+              </p>
+
+              <h3 className="mt-8 font-serif text-4xl italic leading-tight md:text-6xl">
+                And this is only the beginning.
+              </h3>
+
+              <p className="mt-8 text-lg leading-loose text-[#f6f3ea]/75">
+                More sunsets. More adventures. More laughter.
+                More ordinary mornings beside my favorite person.
+                A lifetime of memories still waiting to be made.
+              </p>
+
+              <div className="mx-auto my-12 h-px w-20 bg-[#c4b79f]/50" />
+
+              <p className="font-serif text-3xl">
+                From Florida to Forever.
+              </p>
+
+              <p className="mt-5 text-xs uppercase tracking-[0.3em] text-[#c4b79f]">
+                Florida · Hawaii · Forever
+              </p>
+
+            </div>
+
+          </div>
+
+        </article>
 </section>
 
       <section id="gallery" className="px-6 py-24 md:px-16">
