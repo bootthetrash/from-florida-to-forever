@@ -38,22 +38,80 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="story" className="mx-auto max-w-5xl px-8 py-28 text-center">
-        <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
-          The beginning of everything
-        </p>
-        <h2 className="font-serif text-5xl md:text-7xl">
-          Life looks better
-          <br />
-          <span className="italic">with you.</span>
-        </h2>
-        <p className="mx-auto mt-8 max-w-2xl text-lg leading-loose text-[#6b6b60]">
-          From our first memories together in Florida to
-          starting a new chapter as husbands in Hawaii,
-          this is our little corner of the world. The
-          adventures, the chaos, the laughter, and all
-          the moments in between.
-        </p>
+      <section id="story" className="overflow-hidden bg-[#f8f5ee] px-6 py-24 md:px-12 md:py-32">
+        <div className="mx-auto max-w-6xl">
+          <div className="text-center">
+            <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+              The beginning of everything
+            </p>
+            <h2 className="font-serif text-5xl leading-tight md:text-7xl">
+              Life looks better
+              <br />
+              <span className="italic">with you.</span>
+            </h2>
+            <p className="mx-auto mt-8 max-w-2xl text-lg leading-loose text-[#6b6b60]">
+              From our first memories together in Florida to
+              starting a new chapter as husbands in Hawaii,
+              this is our little corner of the world. The
+              adventures, the chaos, the laughter, and all
+              the moments in between.
+            </p>
+          </div>
+
+          <div className="relative mx-auto mt-16 grid max-w-5xl grid-cols-2 items-center gap-5 md:grid-cols-6 md:gap-0">
+            {[
+              {
+                src: "/story/IMG_0180.jpeg",
+                caption: "The little things.",
+                style: "md:col-span-2 md:rotate-[-6deg] md:translate-y-8",
+              },
+              {
+                src: "/story/IMG_7099.jpeg",
+                caption: "Never a dull moment.",
+                style: "md:col-span-2 md:rotate-[3deg] md:z-10",
+              },
+              {
+                src: "/story/IMG_0602.jpeg",
+                caption: "Making memories.",
+                style: "md:col-span-2 md:rotate-[7deg] md:translate-y-12",
+              },
+              {
+                src: "/story/IMG_2056.jpeg",
+                caption: "My favorite person.",
+                style: "md:col-start-2 md:col-span-2 md:rotate-[-4deg] md:-translate-y-2",
+              },
+              {
+                src: "/story/20261107_144842_de2e8143.jpeg",
+                caption: "Here's to forever.",
+                style: "col-span-2 mx-auto w-3/4 md:mx-0 md:w-full md:col-span-2 md:rotate-[5deg] md:translate-y-6",
+              },
+            ].map((photo) => (
+              <figure
+                key={photo.src}
+                className={`relative bg-white p-3 pb-5 shadow-xl transition-transform duration-500 hover:z-20 hover:rotate-0 hover:scale-105 motion-reduce:transition-none ${photo.style}`}
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.caption}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full object-cover"
+                />
+                <figcaption className="mt-4 text-center font-serif text-sm italic text-[#756b60] md:text-lg">
+                  {photo.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-20 text-center md:mt-28">
+            <p className="font-serif text-3xl italic text-[#526451] md:text-4xl">
+              Different places. Same favorite person.
+            </p>
+            <p className="mt-5 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+              Florida &middot; Hawaii &middot; Forever
+            </p>
+          </div>
+        </div>
       </section>
 
       <section id="adventures" className="bg-[#ebe7de] px-6 py-24 md:px-16">
