@@ -115,48 +115,133 @@ export default function Home() {
       </section>
 
       <section id="adventures" className="bg-[#ebe7de] px-6 py-24 md:px-16">
-        <p className="text-xs uppercase tracking-[0.3em]">
-          Making memories
-        </p>
-        <h2 className="mb-12 mt-4 font-serif text-5xl">
-          The chapters of us.
-        </h2>
+        <div className="mx-auto max-w-6xl">
 
-        <div className="grid gap-6 md:grid-cols-3">
-          {[
-            {
-              number: "01",
-              title: "Where It Began",
-              description: "Florida, where our story started.",
-              color: "bg-[#b6a18b]",
-            },
-            {
-              number: "02",
-              title: "Beyond Home",
-              description: "Exploring the world together.",
-              color: "bg-[#899c91]",
-            },
-            {
-              number: "03",
-              title: "Island Life",
-              description: "Our new chapter in Hawaii.",
-              color: "bg-[#698b91]",
-            },
-          ].map((chapter) => (
-            <article key={chapter.number}>
-              <div className={`flex aspect-[4/5] items-end p-8 text-white ${chapter.color}`}>
-                <span className="font-serif text-7xl opacity-60">
-                  {chapter.number}
+          <div className="mb-20 text-center">
+            <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+              Making memories
+            </p>
+            <h2 className="mt-5 font-serif text-5xl md:text-7xl">
+              The chapters of us.
+            </h2>
+            <p className="mx-auto mt-6 max-w-xl leading-relaxed opacity-70">
+              Every place holds a memory. Every memory
+              brought us a little closer to forever.
+            </p>
+          </div>
+
+          <article id="florida">
+            <div className="grid items-center gap-10 md:grid-cols-2">
+
+              <div className="relative overflow-hidden">
+                <img
+                  src="/adventures/florida/IMG_0994.jpeg"
+                  alt="Making memories together in Florida"
+                  className="aspect-[4/5] w-full object-cover"
+                />
+                <span className="absolute bottom-5 left-6 font-serif text-7xl text-white">
+                  01
                 </span>
               </div>
-              <h3 className="mt-5 font-serif text-3xl">
-                {chapter.title}
-              </h3>
-              <p className="mt-2 text-[#6b6b60]">
-                {chapter.description}
+
+              <div className="md:px-8">
+                <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                  Chapter One
+                </p>
+
+                <h3 className="mt-5 font-serif text-5xl leading-tight md:text-6xl">
+                  Where It All Began.
+                </h3>
+
+                <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#526452]">
+                  Tampa &amp; St. Petersburg, Florida
+                </p>
+
+                <div className="my-8 h-px w-16 bg-[#8d7864]" />
+
+                
+                <p className="text-base leading-relaxed opacity-75">
+                  Before there was an us, there was a version
+                  of me who had almost forgotten what it felt
+                  like to truly enjoy life.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  For years, my world had become incredibly
+                  small. Somewhere between working, staying
+                  home, and trying to make someone else happy,
+                  I had lost a little of myself.
+                </p>
+
+                <p className="mt-6 font-serif text-3xl italic text-[#526452]">
+                  Then I met Hunter.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  There was something about his energy that
+                  I couldn&apos;t explain. Every time I walked
+                  past the bar where he worked, I found myself
+                  hoping he was there. He made me smile without
+                  even trying. Even something as simple as
+                  spending Tuesday nights playing Mario Party
+                  became something I looked forward to.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  Life eventually pulled us in different
+                  directions, but some people have a way of
+                  finding their way back into your story.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  When we finally crossed paths again, neither
+                  of us could have imagined what was about to
+                  happen. What started with a simple hello
+                  turned into countless nights of laughter,
+                  incredible friendships, spontaneous
+                  adventures, and memories that would change
+                  our lives forever.
+                </p>
+
+                <p className="mt-6 font-serif text-2xl leading-relaxed text-[#526452]">
+                  Florida wasn&apos;t where we found our forever.
+                  <br />
+                  It was where we found each other.
+                </p>
+
+<p className="mt-8 font-serif text-3xl italic text-[#526452]">
+                  And that was only the beginning.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+              {[
+                "IMG_0275.jpeg",
+                "IMG_1863.jpeg",
+                "IMG_2359.jpeg",
+                "IMG_7889.jpeg",
+              ].map((photo, index) => (
+                <div key={photo} className="overflow-hidden">
+                  <img
+                    src={`/adventures/florida/${photo}`}
+                    alt={`Florida memory ${index + 1}`}
+                    className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-16 text-center">
+              <p className="font-serif text-3xl italic text-[#526452]">
+                Where our world became ours.
               </p>
-            </article>
-          ))}
+              <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                Florida · Chapter 01
+              </p>
+            </div>
+          </article>
+
         </div>
       </section>
 
