@@ -242,6 +242,107 @@ export default function Home() {
             </div>
           </article>
 
+          <article id="finding-each-other" className="mt-24 border-t border-[#8d7864]/20 pt-24">
+
+            <div className="grid items-center gap-10 md:grid-cols-2">
+
+              <div className="md:px-8">
+                <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                  Chapter Two
+                </p>
+
+                <h3 className="mt-5 font-serif text-5xl leading-tight md:text-6xl">
+                  Finding Each Other Again.
+                </h3>
+
+                <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#526452]">
+                  Las Vegas &amp; Back to Florida
+                </p>
+
+                <div className="my-8 h-px w-16 bg-[#8d7864]" />
+
+                <p className="text-base leading-relaxed opacity-75">
+                  Sometimes life has to fall apart before
+                  you can begin putting it back together.
+                  After a difficult chapter in my life,
+                  I left Florida and spent two months
+                  in Las Vegas.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  When I returned, I found myself walking
+                  into a familiar bar and seeing a familiar
+                  face. There was Hunter, with that same
+                  energy that had drawn me to him from
+                  the very beginning.
+                </p>
+
+                <p className="mt-6 font-serif text-3xl italic text-[#526452]">
+                  This time, nothing was holding us back.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  A simple invitation to hang out turned
+                  into something incredible. We lit up
+                  the town together, surrounded ourselves
+                  with amazing people, and built a circle
+                  of more than thirty friends.
+                </p>
+
+                <p className="mt-5 text-base leading-relaxed opacity-75">
+                  There was always somewhere to go,
+                  someone to see, and another memory
+                  waiting to be made. For the first time
+                  in years, I felt like I was really living.
+                </p>
+
+                <p className="mt-8 font-serif text-3xl italic text-[#526452]">
+                  I found more than love. I found myself again.
+                </p>
+              </div>
+
+              <div className="relative overflow-hidden">
+                <img
+                  src="/adventures/las-vegas/IMG_2272.jpeg"
+                  alt="Celebrating life with friends"
+                  className="aspect-[4/5] w-full object-cover"
+                />
+                <span className="absolute bottom-5 left-6 font-serif text-7xl text-white">
+                  02
+                </span>
+              </div>
+
+            </div>
+
+            <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+              {[
+                "IMG_0354.jpeg",
+                "IMG_0360.jpeg",
+                "IMG_1328.jpeg",
+                "IMG_7426.png",
+              ].map((photo, index) => (
+                <div key={photo} className="overflow-hidden">
+                  <img
+                    src={`/adventures/las-vegas/${photo}`}
+                    alt={`Finding ourselves memory ${index + 1}`}
+                    className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-16 text-center">
+              <p className="font-serif text-3xl italic text-[#526452]">
+                Some people bring you back to life.
+              </p>
+              <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                Finding Each Other Again · Chapter 02
+              </p>
+            </div>
+
+          </article>
+
+
         </div>
       </section>
 
