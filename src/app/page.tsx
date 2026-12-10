@@ -1,3 +1,5 @@
+import MemoryGallery from "./components/MemoryGallery";
+import galleryPhotos from "./components/galleryPhotos.json";
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#f8f5ef] text-[#292b26]">
@@ -891,34 +893,7 @@ export default function Home() {
         </article>
 </section>
 
-      <section id="gallery" className="px-6 py-24 md:px-16">
-        <div className="mb-12 text-center">
-          <p className="text-xs uppercase tracking-[0.3em]">
-            Through our lens
-          </p>
-          <h2 className="mt-4 font-serif text-5xl">
-            Moments worth keeping.
-          </h2>
-        </div>
-
-        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
-          {[
-            "bg-[#bca594]",
-            "bg-[#9ba99b]",
-            "bg-[#d0b7a7]",
-            "bg-[#849b9b]",
-            "bg-[#9d9183]",
-            "bg-[#c3b5a0]",
-            "bg-[#a4b6b4]",
-            "bg-[#c9a5a5]",
-          ].map((color, index) => (
-            <div
-              key={index}
-              className={`aspect-square ${color}`}
-            />
-          ))}
-        </div>
-      </section>
+      <MemoryGallery photos={galleryPhotos} />
 
       <section id="connect" className="bg-[#263e39] px-6 py-24 text-center text-white">
         <p className="text-xs uppercase tracking-[0.3em]">
