@@ -438,6 +438,252 @@ export default function Home() {
 
           </article>
 
+<article id="atlanta" className="mt-24 min-w-0 border-t border-[#8d7864]/20 pt-24">
+
+  <div className="mb-12 text-center">
+    <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+      Chapter Four
+    </p>
+
+    <h3 className="mt-5 font-serif text-5xl md:text-7xl">
+      More Than a Party.
+    </h3>
+
+    <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#526452]">
+      Atlanta, Georgia
+    </p>
+  </div>
+
+  <div className="relative overflow-hidden">
+    <img
+      src="/adventures/atlanta/IMG_1183.jpeg"
+      alt="Our Atlanta adventure with friends"
+      className="h-auto w-full object-contain"
+    />
+    <span className="absolute bottom-6 left-8 font-serif text-8xl text-white drop-shadow-lg">
+      04
+    </span>
+  </div>
+
+  <div className="my-12 grid grid-cols-2 divide-x divide-[#8d7864]/30 text-center">
+    <div>
+      <p className="font-serif text-6xl text-[#526452]">23</p>
+      <p className="mt-3 text-xs uppercase tracking-widest">People</p>
+    </div>
+    <div>
+      <p className="font-serif text-6xl text-[#526452]">7</p>
+      <p className="mt-3 text-xs uppercase tracking-widest">Unforgettable days</p>
+    </div>
+  </div>
+
+  <div className="grid items-center gap-12 md:grid-cols-2">
+
+    <div className="grid min-w-0 grid-cols-2 gap-4">
+      {["6632961356856095371.jpeg", "IMG_0553.jpeg", "IMG_1184.jpeg", "IMG_1420.jpeg"].map((photo, index) => (
+        <div key={photo} className={`min-w-0 overflow-hidden ${index % 2 === 1 ? "mt-8" : ""}`}>
+          <img
+            src={`/adventures/atlanta/${photo}`}
+            alt={`Atlanta memory ${index + 1}`}
+            className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+      ))}
+    </div>
+
+    <div className="min-w-0 md:px-6">
+      <p className="font-serif text-4xl italic leading-tight text-[#526452]">
+        For a little while, the world was one big celebration.
+      </p>
+
+      <div className="my-8 h-px w-16 bg-[#8d7864]" />
+
+      <p className="text-base leading-loose opacity-75">
+        Twenty-three people, one house, and seven days
+        together in Atlanta. It was everything we loved
+        about the life we had built. The laughter, the
+        chaos, the friendships, and the memories that
+        seemed to never end.
+      </p>
+
+      <p className="mt-5 text-base leading-loose opacity-75">
+        We had surrounded ourselves with people who
+        became such a big part of our lives. Some of
+        those memories will always be among our favorites.
+      </p>
+
+      <p className="mt-5 text-base leading-loose opacity-75">
+        But somewhere along the way, our perspective
+        began to change. The constant partying and the
+        intensity of the life around us started to feel
+        overwhelming. We began wondering what else
+        life could look like.
+      </p>
+
+      <p className="mt-5 text-base leading-loose opacity-75">
+        We wanted something more peaceful. Something
+        more meaningful. A life where we could grow
+        together without losing ourselves along the way.
+      </p>
+
+      <p className="mt-8 font-serif text-3xl italic text-[#526452]">
+        We loved the memories. We just knew it was
+        time for something new.
+      </p>
+    </div>
+  </div>
+
+  <div className="mt-16 text-center">
+    <p className="font-serif text-3xl italic text-[#526452]">
+      Some chapters change the way you see the world.
+    </p>
+    <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+      Atlanta · Chapter 04
+    </p>
+  </div>
+
+</article>
+
+<article id="paradise-found" className="mt-24 min-w-0 border-t border-[#8d7864]/20 pt-24">
+
+  <div className="mb-12 text-center">
+    <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+      Chapter Five
+    </p>
+
+    <h3 className="mt-5 font-serif text-5xl md:text-7xl">
+      Paradise Found.
+    </h3>
+
+    <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#526452]">
+      Oʻahu, Hawaii
+    </p>
+  </div>
+
+  <div className="grid items-center gap-12 md:grid-cols-2">
+
+    <div className="relative min-w-0 overflow-hidden">
+      <img
+        src="/adventures/hawaii/20261107_144842_de2e8143.jpeg"
+        alt="Together overlooking the waters of Hawaii"
+        className="aspect-[3/4] w-full object-cover"
+      />
+
+      <span className="absolute bottom-6 left-8 font-serif text-8xl text-white drop-shadow-lg">
+        05
+      </span>
+    </div>
+
+    <div className="min-w-0 md:px-6">
+
+      <p className="font-serif text-4xl italic leading-tight text-[#526452]">
+        Nine days that changed our lives forever.
+      </p>
+
+      <div className="my-8 h-px w-16 bg-[#8d7864]" />
+
+      <p className="text-base leading-loose opacity-75">
+        After everything we had experienced together,
+        we decided to take one more vacation. But this
+        time, we weren&apos;t just looking for another
+        adventure. We were looking for somewhere we
+        could imagine calling home.
+      </p>
+
+      <p className="mt-5 text-base leading-loose opacity-75">
+        From the moment we arrived in Hawaii, something
+        felt different. The ocean, the mountains, the
+        sunsets, and the feeling of being so far away
+        from everything we had known.
+      </p>
+
+      <p className="mt-5 text-base leading-loose opacity-75">
+        Somewhere between exploring the island and
+        falling in love with our surroundings, I
+        decided there was something else I wanted
+        to make official.
+      </p>
+
+      <p className="mt-8 font-serif text-3xl italic text-[#526452]">
+        I wanted forever with him.
+      </p>
+
+    </div>
+  </div>
+
+  <div className="my-16 bg-[#f6f3eb] px-6 py-16 text-center md:px-16">
+
+    <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+      The proposal
+    </p>
+
+    <h4 className="mt-6 font-serif text-4xl md:text-6xl">
+      Before the sun came up.
+    </h4>
+
+    <div className="mx-auto my-8 h-px w-16 bg-[#8d7864]" />
+
+    <div className="mx-auto max-w-2xl">
+
+      <p className="text-lg leading-loose opacity-75">
+        We were out enjoying dinner when I told Hunter
+        I needed to use the restroom. With a little
+        help from our friend keeping him distracted,
+        I slipped away to buy the ring.
+      </p>
+
+      <p className="mt-6 text-lg leading-loose opacity-75">
+        The next morning, I woke up three hours early.
+        I wanted everything to be perfect. When it was
+        finally time, I woke him up and took him down
+        to Waikiki Beach to watch the sunrise.
+      </p>
+
+      <p className="mt-6 text-lg leading-loose opacity-75">
+        There, with the ocean beside us and the sun
+        beginning to rise, I asked him to spend the
+        rest of his life with me.
+      </p>
+
+      <p className="my-12 font-serif text-6xl italic text-[#526452] md:text-8xl">
+        He said yes.
+      </p>
+
+      <p className="text-lg leading-loose opacity-75">
+        We came to Hawaii wondering what our future
+        might look like. We left knowing who we wanted
+        to spend it with, and where we hoped that
+        future would begin.
+      </p>
+
+    </div>
+  </div>
+
+  <div className="grid min-w-0 grid-cols-2 gap-4 md:grid-cols-3">
+    {["20261107_141116_3d07a424.jpeg", "20261109_123748_4741d24c.jpeg", "IMG_0180.jpeg", "IMG_0335.jpeg", "IMG_1608.jpeg", "IMG_1931.jpeg"].map((photo, index) => (
+      <div key={photo} className="min-w-0 overflow-hidden">
+        <img
+          src={`/adventures/hawaii/${photo}`}
+          alt={`Our first Hawaii adventure ${index + 1}`}
+          className="aspect-[4/5] w-full object-cover transition-transform duration-500 hover:scale-105"
+        />
+      </div>
+    ))}
+  </div>
+
+  <div className="mt-16 text-center">
+    <p className="font-serif text-3xl italic text-[#526452]">
+      We found paradise. And a reason to return.
+    </p>
+
+    <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+      Hawaii · Chapter 05
+    </p>
+  </div>
+
+</article>
+
+
+
 
 
         </div>
