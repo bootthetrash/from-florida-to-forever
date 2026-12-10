@@ -342,6 +342,103 @@ export default function Home() {
 
           </article>
 
+          <article id="new-york" className="mt-24 border-t border-[#8d7864]/20 pt-24">
+
+            <div className="mb-12 text-center">
+              <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                Chapter Three
+              </p>
+
+              <h3 className="mt-5 font-serif text-5xl md:text-7xl">
+                A City of Dreams.
+              </h3>
+
+              <p className="mt-5 text-xs uppercase tracking-[0.2em] text-[#526452]">
+                New York &amp; New Jersey
+              </p>
+            </div>
+
+            <div className="relative overflow-hidden">
+              <img
+                src="/adventures/new-york/IMG_0602.jpeg"
+                alt="Together on our New York adventure"
+                className="aspect-[16/10] w-full object-cover md:aspect-[21/9]"
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+
+              <span className="absolute bottom-6 left-8 font-serif text-8xl text-white">
+                03
+              </span>
+            </div>
+
+            <div className="mx-auto max-w-2xl py-14 text-center">
+
+              <p className="font-serif text-3xl italic text-[#526452]">
+                A different city. Just the two of us.
+              </p>
+
+              <div className="mx-auto my-8 h-px w-16 bg-[#8d7864]" />
+
+              <p className="text-lg leading-loose opacity-75">
+                Back in Florida, there was always someone
+                around, somewhere to be, and something
+                happening. But New York was different.
+                This adventure belonged to just us.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose opacity-75">
+                From experiencing Broadway together to
+                exploring the American Dream Mall, we
+                spent our days discovering new places,
+                laughing, and enjoying each other&apos;s
+                company away from our usual world.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose opacity-75">
+                It was a reminder of how much fun we
+                could have together, no matter where
+                we were. We didn&apos;t need a familiar
+                place or a room full of people to make
+                incredible memories.
+              </p>
+
+              <p className="mt-8 font-serif text-3xl italic text-[#526452]">
+                The world felt bigger with you beside me.
+              </p>
+
+            </div>
+
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
+              {[
+                "IMG_0560.jpeg",
+                "IMG_0570.jpeg",
+                "IMG_0627.jpeg",
+                "IMG_0666.jpeg",
+              ].map((photo, index) => (
+                <div key={photo} className="overflow-hidden">
+                  <img
+                    src={`/adventures/new-york/${photo}`}
+                    alt={`New York memory ${index + 1}`}
+                    className="aspect-[3/4] w-full object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-16 text-center">
+              <p className="font-serif text-3xl italic text-[#526452]">
+                Anywhere feels like home with you.
+              </p>
+
+              <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+                New York · Chapter 03
+              </p>
+            </div>
+
+          </article>
+
+
 
         </div>
       </section>
