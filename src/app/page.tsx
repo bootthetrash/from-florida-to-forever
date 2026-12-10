@@ -687,7 +687,96 @@ export default function Home() {
 
 
         </div>
-      </section>
+      
+        <article id="cruises" className="mx-auto mt-24 w-full max-w-6xl border-t border-[#8d7864]/20 pt-24">
+
+          <div className="mb-12 text-center">
+            <p className="text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+              Chapter Six
+            </p>
+            <h2 className="mt-6 font-serif text-5xl md:text-7xl">
+              Between Two Worlds.
+            </h2>
+            <p className="mt-5 text-xs uppercase tracking-[0.25em] text-[#526452]">
+              The Caribbean · 2026
+            </p>
+          </div>
+
+          <div className="relative aspect-[16/9] w-full overflow-hidden">
+            <img
+              src="/adventures/cruises/IMG_1936.jpeg"
+              alt="Turquoise Caribbean waters"
+              className="h-full w-full object-cover"
+            />
+            <span className="absolute bottom-6 left-8 font-serif text-7xl text-white">
+              06
+            </span>
+          </div>
+
+          <div className="my-12 grid grid-cols-2 divide-x divide-[#8d7864]/30 text-center">
+            <div className="px-4">
+              <p className="font-serif text-4xl text-[#526452] md:text-6xl">Nov 27</p>
+              <p className="mt-3 text-xs uppercase tracking-widest">Departure</p>
+            </div>
+            <div className="px-4">
+              <p className="font-serif text-4xl text-[#526452] md:text-6xl">Dec 05</p>
+              <p className="mt-3 text-xs uppercase tracking-widest">Return to Miami</p>
+            </div>
+          </div>
+
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#8d7864]">
+              Cayman Islands · Jamaica · Bahamas
+            </p>
+
+            <p className="mt-8 text-lg leading-loose text-[#626459]">
+              On November 27, we said goodbye to Florida and stepped aboard Virgin Voyages. Our belongings were packed, our decision was made, and somewhere beyond the horizon was the life we had been dreaming about.
+            </p>
+
+            <p className="mt-6 text-lg leading-loose text-[#626459]">
+              For eight days, we explored the Caribbean, watched incredible shows, laughed, and enjoyed being together. For a little while, we existed somewhere between the life we were leaving behind and the one we were about to begin.
+            </p>
+
+            <p className="mt-6 text-lg leading-loose text-[#626459]">
+              When we returned to Miami on December 5, we were not going home to Florida. We were heading toward a different kind of home. One we had chosen together.
+            </p>
+
+            <p className="mt-10 font-serif text-3xl italic text-[#526452]">
+              Somewhere between goodbye and a new beginning.
+            </p>
+          </div>
+
+          <div className="mt-14 grid grid-cols-2 gap-4 md:grid-cols-3">
+            {[
+              "IMG_0339.jpeg",
+              "IMG_0340.jpeg",
+              "IMG_0341.jpeg",
+              "IMG_0342.jpeg",
+              "IMG_0343.jpeg",
+              "IMG_1935.jpeg",
+            ].map((photo) => (
+              <div key={photo} className="aspect-[4/5] min-w-0 overflow-hidden">
+                <img
+                  src={`/adventures/cruises/${photo}`}
+                  alt="Our Caribbean memories"
+                  loading="lazy"
+                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                />
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-16 pb-8 text-center">
+            <p className="font-serif text-3xl italic text-[#526452]">
+              Our next destination was forever.
+            </p>
+            <p className="mt-4 text-xs uppercase tracking-[0.3em] text-[#8d7864]">
+              The Caribbean · Chapter 06
+            </p>
+          </div>
+
+        </article>
+</section>
 
       <section id="gallery" className="px-6 py-24 md:px-16">
         <div className="mb-12 text-center">
