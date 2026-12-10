@@ -860,7 +860,92 @@ export default function Home() {
               ))}
             </div>
 
-            <div className="mx-auto max-w-3xl pb-6 pt-20 text-center">
+            
+          <div id="rainforest" className="min-w-0 pt-24 pb-16">
+
+            <div className="mx-auto max-w-3xl text-center pb-12">
+              <p className="text-xs uppercase tracking-[0.3em] text-[#c4b79f]">
+                Chapter VII
+              </p>
+
+              <h2 className="mt-6 font-serif text-5xl leading-tight md:text-7xl">
+                Into the Wild.
+              </h2>
+
+              <p className="mt-5 text-xs uppercase tracking-widest text-[#c4b79f]">
+                Mānoa Falls, Oʻahu — December 2026
+              </p>
+
+              <p className="mt-8 font-serif text-2xl italic">
+                Our forever is becoming an adventure.
+              </p>
+
+              <p className="mt-8 text-lg leading-loose text-[#f6f3ea]/75">
+                Trading city streets for muddy trails, towering
+                trees and waterfalls tucked away in the Hawaiian
+                rainforest. There is an entire island waiting
+                for us to explore, and we are finally taking
+                the time to experience it together.
+              </p>
+
+              <p className="mt-6 text-lg leading-loose text-[#f6f3ea]/75">
+                More adventures, more laughter, more time together.
+                This is the life we want to live.
+              </p>
+            </div>
+
+            <div className="mx-auto mb-6 max-w-2xl overflow-hidden">
+              <img
+                src="/adventures/rainforest/IMG_2106.jpeg"
+                alt="A kiss beneath the Hawaiian waterfall"
+                loading="lazy"
+                className="block h-auto w-full"
+              />
+            </div>
+
+            <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
+              {[
+                "IMG_2103.jpeg",
+                "IMG_2099.jpeg",
+                "IMG_2095.jpeg",
+                "IMG_2092.jpeg",
+                "IMG_2089.jpeg",
+                "IMG_2085.jpeg",
+                "IMG_2082.jpeg",
+                "IMG_2076.jpeg",
+                "IMG_2078.jpeg"
+              ].map((photo) => (
+                <div
+                  key={photo}
+                  className="aspect-[4/5] min-w-0 overflow-hidden"
+                >
+                  <img
+                    src={`/adventures/rainforest/${photo}`}
+                    alt="Adventures through the Hawaiian rainforest"
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 hover:scale-105"
+                    style={{
+                      imageOrientation: "from-image",
+                      transform: photo === "IMG_2085.jpeg"
+                        ? "rotate(90deg) scale(1.25)"
+                        : ["IMG_2082.jpeg", "IMG_2076.jpeg", "IMG_2078.jpeg"].includes(photo)
+                        ? "rotate(-90deg) scale(1.25)"
+                        : undefined
+                    }}
+                  />
+                </div>
+              ))}
+            </div>
+
+            <div className="mx-auto mt-16 max-w-3xl text-center">
+              <p className="font-serif text-3xl italic md:text-4xl">
+                Wherever life takes us, we go together.
+              </p>
+            </div>
+
+          </div>
+
+<div className="mx-auto max-w-3xl pb-6 pt-20 text-center">
 
               <p className="text-xs uppercase tracking-[0.3em] text-[#c4b79f]">
                 To be continued
