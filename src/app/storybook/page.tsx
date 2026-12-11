@@ -141,6 +141,24 @@ export default function Storybook() {
             </option>
           ))}
         </select>
+          <a
+            href="/exclusive"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              background: "#435641",
+              color: "#fffaf0",
+              padding: "8px 12px",
+              borderRadius: "6px",
+              fontSize: "12px",
+              textDecoration: "none",
+              whiteSpace: "nowrap",
+              marginLeft: "8px"
+            }}
+          >
+            Exclusive Content
+          </a>
       </header>
 
       <div
