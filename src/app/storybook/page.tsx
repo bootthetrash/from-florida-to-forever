@@ -157,7 +157,7 @@ export default function Storybook() {
               marginLeft: "8px"
             }}
           >
-            Exclusive Content
+            Beyond the Pages
           </a>
       </header>
 

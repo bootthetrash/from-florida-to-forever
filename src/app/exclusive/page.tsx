@@ -1,102 +1,109 @@
 import Link from "next/link";
+import Image from "next/image";
 
-const links = [
+const socials = [
   {
-    title: "Our Private World",
-    subtitle: "Exclusive access · 18+",
-    url: "https://onlyfans.com/hunt.me777",
-    featured: true,
+    name: "Instagram",
+    description: "Follow our everyday adventures in paradise.",
+    icon: "◎",
+    url: "https://www.instagram.com/withtheflowsz",
   },
   {
-    title: "Behind the Scenes",
-    subtitle: "Follow our everyday adventures",
-    url: "https://www.instagram.com/withtheflowsz",
-    featured: true,
+    name: "X / Twitter",
+    description: "Another side of our everyday lives.",
+    icon: "𝕏",
+    url: "",
+  },
+  {
+    name: "Amazon Storefront",
+    description: "Discover some of our favorite things.",
+    icon: "a",
+    url: "",
   },
 ];
 
-export default function ExclusivePage() {
+export default function BeyondThePages() {
   return (
-    <main className="min-h-screen bg-[#f8f4eb] text-[#354635]">
-      <div className="mx-auto max-w-xl px-6 py-8">
+    <main className="min-h-screen bg-[#F7F3E9] text-[#244735]">
+      <div className="mx-auto max-w-xl px-5 py-6">
 
-        <nav className="flex justify-center gap-8 border-b border-[#d2d5c8] pb-5 text-sm">
-          <Link href="/">Cover</Link>
-          <span className="border-b border-[#52664d] pb-1">
-            Exclusive Content
-          </span>
-        </nav>
+        <Link href="/" className="text-sm hover:underline">
+          ← Return to Our Story
+        </Link>
 
-        <header className="py-10 text-center">
-          <p className="text-[10px] tracking-[0.3em] uppercase">
-            From Florida to Forever
+        <div className="relative mt-6 h-64 overflow-hidden rounded-xl border border-[#B4965D]">
+          <Image
+            src="/IMG_1979.jpeg"
+            alt="Thomas and Hunter"
+            fill
+            sizes="(max-width: 640px) 100vw, 576px"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-black/10" />
+        </div>
+
+        <header className="py-7 text-center">
+          <p className="text-xs tracking-[0.3em]">
+            THOMAS & HUNTER
           </p>
-
-          <h1 className="mt-5 font-serif text-4xl sm:text-5xl">
+          <h1 className="mt-3 font-serif text-4xl italic">
             Beyond the Pages
           </h1>
-
-          <p className="mt-4 font-serif italic text-[#73806a]">
-            Not everything makes it into the storybook.
+          <p className="mt-3 text-sm opacity-75">
+            There's more to our story than what fits
+            between the pages.
           </p>
         </header>
 
-        <div className="mx-auto h-72 max-w-sm overflow-hidden rounded-t-[160px] rounded-b-md">
-          <img
-            src="/IMG_1979.jpeg"
-            alt="Our little corner of paradise"
-            className="h-full w-full object-cover"
-          />
+        <div className="space-y-3">
+          {socials.map((social) => {
+            const content = (
+              <>
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10 text-3xl">
+                  {social.icon}
+                </span>
+                <div>
+                  <h2 className="font-serif text-xl">
+                    {social.name}
+                  </h2>
+                  <p className="mt-1 text-xs text-white/70">
+                    {social.url ? social.description : "Coming soon"}
+                  </p>
+                </div>
+              </>
+            );
+
+            const style = "flex items-center gap-4 rounded-xl border border-[#B4965D]/40 bg-[#244735] p-4 text-white transition";
+
+            return social.url ? (
+              <a
+                key={social.name}
+                href={social.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`${style} hover:bg-[#325A43]`}
+              >
+                {content}
+              </a>
+            ) : (
+              <div key={social.name} className={`${style} opacity-80`}>
+                {content}
+              </div>
+            );
+          })}
         </div>
 
-        <p className="mx-auto max-w-sm py-8 text-center font-serif text-lg leading-relaxed">
-          You've seen our adventures.
-          <br />
-          Now discover a little more of us.
-        </p>
-
-        <section className="mx-auto grid max-w-sm gap-4">
-          {links.map((link) => (
-            <a
-              key={link.title}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`flex items-center justify-between rounded-md border p-5 transition-all hover:scale-[1.02] ${
-                link.featured
-                  ? "border-[#435641] bg-[#435641] text-[#fffaf0]"
-                  : "border-[#b5c0ab] text-[#354635]"
-              }`}
-            >
-              <div>
-                <h2 className="font-serif text-xl">
-                  {link.title}
-                </h2>
-                <p className="mt-2 text-xs opacity-75">
-                  {link.subtitle}
-                </p>
-              </div>
-              <img
-                src={
-                  link.url.includes("onlyfans.com")
-                    ? "https://cdn.simpleicons.org/onlyfans/00AFF0"
-                    : "https://cdn.simpleicons.org/instagram/E4405F"
-                }
-                alt={link.url.includes("onlyfans.com") ? "OnlyFans" : "Instagram"}
-                className="h-11 w-11 rounded-xl bg-white p-2 object-contain"
-              />
-            </a>
-          ))}
-        </section>
-
-        <div className="py-10 text-center">
-          <Link href="/" className="text-sm hover:underline">
-            ← Return to Our Story
+        <div className="mt-8 flex justify-end">
+          <Link
+            href="/private"
+            className="rounded-md border border-[#B4965D] px-4 py-2 text-xs text-[#8A6E36] hover:bg-[#B4965D]/10"
+          >
+            Private Access · 18+
           </Link>
         </div>
 
-        <footer className="border-t border-[#d2d5c8] pt-6 text-center text-[10px] tracking-[0.3em]">
-          FLORIDA ♡ FOREVER
+        <footer className="mt-10 text-center font-serif text-xs opacity-60">
+          From Florida to Forever
         </footer>
 
       </div>
